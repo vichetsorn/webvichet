@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shop handcrafted modern furniture by Furni Studio.">
+  <title>Shop | Furni — Modern Interior Design Studio</title>
+
+  <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">Furni<span>.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4 mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="./shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About us</a></li>
+          <li class="nav-item"><a class="nav-link" href="./services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="./blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact us</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3 ms-lg-4 mt-2 mt-lg-0">
+          <a class="nav-icon-link" href="./contact.html" aria-label="Client Account"><i class="bi bi-person"></i></a>
+          <a class="nav-icon-link" href="./shop.html" aria-label="Shopping Bag"><i class="bi bi-cart3"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero-section py-5">
+      <div class="container">
+        <span class="hero-eyebrow mb-3"><i class="bi bi-bag-heart"></i> Furniture Collection</span>
+        <h1 class="hero-title mb-2">Shop Modern Pieces</h1>
+        <p class="hero-lead mb-0" style="max-width: 560px;">
+          Handcrafted seating and living room centerpieces built from FSC solid timber, velvet, bouclé, and leather.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-5 bg-furni-light">
+      <div class="container py-lg-3">
+        <!-- Bootstrap Tabs (zero custom JS) -->
+        <ul class="nav nav-pills furni-pills gap-2 mb-4" id="shopTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="all-tab" data-bs-toggle="pill" data-bs-target="#tab-all" type="button" role="tab">All Pieces</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="lounge-tab" data-bs-toggle="pill" data-bs-target="#tab-lounge" type="button" role="tab">Lounge Chairs</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="sofa-tab" data-bs-toggle="pill" data-bs-target="#tab-sofa" type="button" role="tab">Sofas</button>
+          </li>
+        </ul>
+
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="tab-all" role="tabpanel">
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <article class="product-item">
+                  <img class="mb-3" src="../images/chair-nordic.jpg" alt="Nordic Chair">
+                  <h2 class="h5 fw-semibold mb-1">Nordic Chair</h2>
+                  <p class="small text-secondary mb-1">Solid Oak &amp; Cream Bouclé</p>
+                  <strong class="d-block fs-5 mb-3">$150.00</strong>
+                  <a class="btn btn-furni-dark btn-sm" href="./contact.html"><i class="bi bi-bag-plus me-1"></i> Order Piece</a>
+                </article>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <article class="product-item">
+                  <img class="mb-3" src="../images/chair-kruzo.jpg" alt="Kruzo Aero Chair">
+                  <h2 class="h5 fw-semibold mb-1">Kruzo Aero Chair</h2>
+                  <p class="small text-secondary mb-1">Walnut &amp; Cognac Leather</p>
+                  <strong class="d-block fs-5 mb-3">$280.00</strong>
+                  <a class="btn btn-furni-dark btn-sm" href="./contact.html"><i class="bi bi-bag-plus me-1"></i> Order Piece</a>
+                </article>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <article class="product-item">
+                  <img class="mb-3" src="../images/chair-ergo.jpg" alt="Ergonomic Chair">
+                  <h2 class="h5 fw-semibold mb-1">Ergonomic Chair</h2>
+                  <p class="small text-secondary mb-1">Sage Textile &amp; Matte Steel</p>
+                  <strong class="d-block fs-5 mb-3">$145.00</strong>
+                  <a class="btn btn-furni-dark btn-sm" href="./contact.html"><i class="bi bi-bag-plus me-1"></i> Order Piece</a>
+                </article>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <article class="product-item">
+                  <img class="mb-3" src="../images/hero-sofa.jpg" alt="Atelier Velvet Sofa">
+                  <h2 class="h5 fw-semibold mb-1">Atelier Velvet Sofa</h2>
+                  <p class="small text-secondary mb-1">Deep Sage Velvet &amp; Walnut</p>
+                  <strong class="d-block fs-5 mb-3">$890.00</strong>
+                  <a class="btn btn-furni-dark btn-sm" href="./contact.html"><i class="bi bi-bag-plus me-1"></i> Order Piece</a>
+                </article>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <article class="product-item">
+                  <img class="mb-3" src="../images/about-interior.jpg" alt="Copenhagen Linen Sofa">
+                  <h2 class="h5 fw-semibold mb-1">Copenhagen Linen Sofa</h2>
+                  <p class="small text-secondary mb-1">Oatmeal Linen &amp; White Oak</p>
+                  <strong class="d-block fs-5 mb-3">$1,120.00</strong>
+                  <a class="btn btn-furni-dark btn-sm" href="./contact.html"><i class="bi bi-bag-plus me-1"></i> Order Piece</a>
+                </article>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <article class="product-item">
+                  <img class="mb-3" src="../images/studio-craft.jpg" alt="Studio Material Kit">
+                  <h2 class="h5 fw-semibold mb-1">Studio Material Kit</h2>
+                  <p class="small text-secondary mb-1">12 Timber, Stone &amp; Linen Swatches</p>
+                  <strong class="d-block fs-5 mb-3">$35.00</strong>
+                  <a class="btn btn-furni-dark btn-sm" href="./contact.html"><i class="bi bi-bag-plus me-1"></i> Order Kit</a>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="tab-lounge" role="tabpanel">
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <article class="product-item">
+                  <img class="mb-3" src="../images/chair-nordic.jpg" alt="Nordic Chair">
+                  <h2 class="h5 fw-semibold mb-1">Nordic Chair</h2>
+                  <p class="small text-secondary mb-1">Solid Oak &amp; Cream Bouclé</p>
+                  <strong class="d-block fs-5 mb-3">$150.00</strong>
+                  <a class="btn btn-furni-dark btn-sm" href="./contact.html"><i class="bi bi-bag-plus me-1"></i> Order Piece</a>
+                </article>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <article class="product-item">
+                  <img class="mb-3" src="../images/chair-kruzo.jpg" alt="Kruzo Aero Chair">
+                  <h2 class="h5 fw-semibold mb-1">Kruzo Aero Chair</h2>
+                  <p class="small text-secondary mb-1">Walnut &amp; Cognac Leather</p>
+                  <strong class="d-block fs-5 mb-3">$280.00</strong>
+                  <a class="btn btn-furni-dark btn-sm" href="./contact.html"><i class="bi bi-bag-plus me-1"></i> Order Piece</a>
+                </article>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <article class="product-item">
+                  <img class="mb-3" src="../images/chair-ergo.jpg" alt="Ergonomic Chair">
+                  <h2 class="h5 fw-semibold mb-1">Ergonomic Chair</h2>
+                  <p class="small text-secondary mb-1">Sage Textile &amp; Matte Steel</p>
+                  <strong class="d-block fs-5 mb-3">$145.00</strong>
+                  <a class="btn btn-furni-dark btn-sm" href="./contact.html"><i class="bi bi-bag-plus me-1"></i> Order Piece</a>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="tab-sofa" role="tabpanel">
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <article class="product-item">
+                  <img class="mb-3" src="../images/hero-sofa.jpg" alt="Atelier Velvet Sofa">
+                  <h2 class="h5 fw-semibold mb-1">Atelier Velvet Sofa</h2>
+                  <p class="small text-secondary mb-1">Deep Sage Velvet &amp; Walnut</p>
+                  <strong class="d-block fs-5 mb-3">$890.00</strong>
+                  <a class="btn btn-furni-dark btn-sm" href="./contact.html"><i class="bi bi-bag-plus me-1"></i> Order Piece</a>
+                </article>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <article class="product-item">
+                  <img class="mb-3" src="../images/about-interior.jpg" alt="Copenhagen Linen Sofa">
+                  <h2 class="h5 fw-semibold mb-1">Copenhagen Linen Sofa</h2>
+                  <p class="small text-secondary mb-1">Oatmeal Linen &amp; White Oak</p>
+                  <strong class="d-block fs-5 mb-3">$1,120.00</strong>
+                  <a class="btn btn-furni-dark btn-sm" href="./contact.html"><i class="bi bi-bag-plus me-1"></i> Order Piece</a>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-section py-4">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-secondary">
+      <span>&copy; 2026 Furni Modern Interior Design Studio. All rights reserved.</span>
+      <a class="fw-semibold text-furni text-decoration-none" href="./about.html">Explore Our Studio &rarr;</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
